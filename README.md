@@ -14,11 +14,7 @@ punctuation commands.
 
 ---
 
-## Features
-
-- **Live transcription** — text appears as you speak (no record/stop/upload)
-- **Language dropdown** — Auto-detect + the 10 flux languages (English, Hindi, Spanish, French, German, Portuguese, Italian, Dutch, Russian, Japanese)
-- **Blank clinical note** — one clean textarea, filled only by your dictation
+## 
 - **Voice punctuation commands** — say "comma", "full stop", "next line"…
 - **Auto-capitalization** — after sentence ends and line breaks
 - **Interim preview** — the current turn shows in gray before it's finalized
